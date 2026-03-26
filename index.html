@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pizzaria Bella Massa — Cardápio</title>
+  <script>
+    let total_a_pagar = 0;
+    function conta(valor) {
+      total_a_pagar += valor;
+      document.getElementById("total").innerText = "Total: R$ " + total_a_pagar.toFixed(2);
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Pizzaria Bella Massa</h1>
+    <p>Cardápio Online</p>
+  </header>
+
+  <nav>
+    <a href="#pizzas">Pizzas</a> |
+    <a href="#bebidas">Bebidas</a> |
+    <a href="#sobremesas">Sobremesas</a>
+  </nav>
+
+  <main>
+    <section id="pizzas">
+      <h2>Pizzas</h2>
+      <ul>
+        <li><a href="javascript:conta(45)">Pizza de Calabresa - R$ 45,00</a></li>
+        <li><a href="javascript:conta(42)">Pizza de Mussarela - R$ 42,00</a></li>
+        <li><a href="javascript:conta(48)">Pizza Portuguesa - R$ 48,00</a></li>
+      </ul>
+    </section>
+
+    <section id="bebidas">
+      <h2>Bebidas</h2>
+      <ul>
+        <li><a href="javascript:conta(12)\">Refrigerante 2L - R$ 12,00</a></li>
+        <li><a href="javascript:conta(10)\">Suco Natural - R$ 10,00</a></li>
+        <li><a href="javascript:conta(5)">Água Mineral - R$ 5,00</a></li>
+      </ul>
+    </section>
+
+    <section id="sobremesas">
+      <h2>Sobremesas</h2>
+      <ul>
+        <li><a href="javascript:conta(15)">Pudim - R$ 15,00</a></li>
+        <li><a href="javascript:conta(14)">Mousse de Maracujá - R$ 14,00</a></li>
+        <li><a href="javascript:conta(16)">Brownie - R$ 16,00</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Seu Pedido</h2>
+      <p id="total">Total: R$ 0.00</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Faça seu pedido pelo WhatsApp: (99) 99999-9999</p>
+  </footer>
+</body>
+</html>
